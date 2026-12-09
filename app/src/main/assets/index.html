@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14213d">
+    <title>Salman Plus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Salman Plus</h1>
+    <p>Your Smart Learning Companion</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Welcome to Salman Plus!</h2>
+        <p>Learn, practise and prepare for your CBSE examinations.</p>
+    </section>
+
+    <section class="dashboard">
+        <h2>Learning Centre</h2>
+
+        <div class="menu">
+            <button onclick="openSection('mcq')">MCQ Practice</button>
+            <button onclick="openSection('short')">Short Answer</button>
+            <button onclick="openSection('long')">Long Answer</button>
+            <button onclick="openSection('case')">Case-Based Questions</button>
+            <button onclick="openSection('picture')">Picture-Based Questions</button>
+            <button onclick="openSection('map')">Map-Based Questions</button>
+        </div>
+    </section>
+
+    <section id="content">
+        <h2>Start Learning</h2>
+        <p>Select a category above to begin.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Salman Plus | Learn Beyond Limits</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
