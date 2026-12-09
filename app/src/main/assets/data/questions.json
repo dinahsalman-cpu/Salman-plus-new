@@ -1,0 +1,20 @@
+
+{
+  "appName": "Salman Plus",
+  "class": 10,
+  "board": "CBSE",
+  "subject": [
+    "History",
+    "Geography",
+    "Political Science",
+    "Economics"
+  ],
+  "questions": {
+    "mcq": [],
+    "shortAnswer": [],
+    "longAnswer": [],
+    "caseBased": [],
+    "pictureBased": [],
+    "mapBased": []
+  }
+}
